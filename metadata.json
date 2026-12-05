@@ -1,0 +1,6 @@
+{
+  "name": "Apex Manual Drive",
+  "description": "Realistic 3D manual-transmission driving simulator with physical engine RPM, clutch bite point, 5-speed gearbox, and stalling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
